@@ -1,0 +1,6 @@
+# Raspberry Pi (robot/): install with apt instead:
+#   sudo apt install python3-opencv python3-numpy python3-gpiozero python3-lgpio ffmpeg
+# PC (training/):
+numpy
+pillow
+opencv-python

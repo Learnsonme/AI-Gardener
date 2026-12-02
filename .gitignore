@@ -1,0 +1,17 @@
+# datasets and generated training files (too big for git)
+dataset/
+training/dataset/
+training/trainning_array/
+training/checkpoint.npz
+training/best_acc.txt
+training/train_log.csv
+
+# robot run output
+robot/run_*/
+robot/plant_*.jpg
+*.mp4
+
+# Python / macOS
+__pycache__/
+*.pyc
+.DS_Store

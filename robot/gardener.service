@@ -1,0 +1,17 @@
+[Unit]
+Description=AI Gardener rover
+After=multi-user.target
+
+[Service]
+# change YOUR_USERNAME and the path to where you copied the robot/ folder
+User=YOUR_USERNAME
+WorkingDirectory=/home/YOUR_USERNAME/AI-Gardener/robot
+# give the USB camera time to start before the program opens it
+ExecStartPre=/bin/sleep 10
+ExecStart=/usr/bin/python3 main.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
