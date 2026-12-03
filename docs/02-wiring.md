@@ -12,13 +12,15 @@
 3 × 18650 (series) +  ──► 5 A fuse ──► power switch ──► L298N "12V"
 3 × 18650 (series) −  ───────────────────────────────► L298N "GND"
 L298N "GND"           ──► Raspberry Pi GND (pin 6)      ← shared ground, required
-USB-C power bank      ──► Raspberry Pi USB-C            ← Pi has its own power
+2 × 18650 (series)    ──► 5 V buck converter (5.1 V) ──► Raspberry Pi   ← Pi has its own power
 ```
 
 - Put the fuse **as close to the battery as possible**, so every wire after it is protected.
 - Use **16–18 AWG** wire for battery and motor wires. Keep them short.
 - Check with a multimeter: about **11–12.6 V** across the L298N's 12V and GND with the switch on, and the right polarity.
 - Keep the fuse holder and all wires **away from the wheels and steering**. A fuse holder rubbing on a wheel stopped my rover from moving.
+
+**Pi battery:** set the buck converter's output to about **5.1 V** with a multimeter **before** connecting the Pi. Measure again while the Pi boots: if it drops below about 4.9 V, the cells are too low. A 5 V, 3 A power bank also works as a backup (that's what I used in my demo, because both batteries failed at the last minute).
 
 ## Motors (L298N)
 
@@ -59,7 +61,7 @@ Plug the USB webcam into a Pi USB port and **tie the cable down**, so it can't b
 
 ## Safe power-on order
 
-1. Pi on (power bank), motor switch **off**.
+1. Pi on (its own 2-cell pack), motor switch **off**.
 2. Start the program (or let it auto-start).
 3. Motor power **on**, then flip the start switch.
 4. To stop: start switch off (or Ctrl+C), then motor power off.
