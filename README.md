@@ -4,6 +4,10 @@ A small, low-cost robot that **finds a plant, drives to it, takes a photo and ch
 
 It was my first robotics project, built at home on an upcycled RC car, and entered in WAICY 2026 (AI Showcase track). This repo is a build manual, so anyone with basic electronics skills can make their own.
 
+**▶ Watch the demo:** https://youtu.be/nFIvU3PDWVg
+
+<p align="center"><a href="https://youtu.be/nFIvU3PDWVg"><img src="https://img.youtube.com/vi/nFIvU3PDWVg/hqdefault.jpg" width="60%" alt="AI Gardener demo video"></a></p>
+
 <p align="center">
   <img src="docs/images/rover_front.jpg" width="45%">
   <img src="docs/images/result_wilted.jpg" width="45%">
@@ -75,7 +79,7 @@ High-drain batteries and a stronger MOSFET motor driver, an ESP32 to handle the 
 ## Credits
 
 - The fully connected network (`og_network.py`) is Michael Nielsen's `network.py` from [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/) (MIT licence). I extended it with my own convolution, max pooling and backpropagation through them (`cnn_layers.py`).
-- Datasets: plant images from Kaggle, GitHub and Mendeley Data. **TODO: add the exact dataset names and links here.**
+- Datasets: public plant images from Kaggle, GitHub and Mendeley Data (the images and training arrays are not included in this repo).
 - An AI assistant helped explain concepts and review code.
 
 Built by Hariyank ([@Learnsonme](https://github.com/Learnsonme)).

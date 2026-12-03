@@ -31,7 +31,7 @@ The scores are sigmoid outputs, so they don't add up to 1. Read them as "how str
 | Yellowing (nutrient deficiencies, subfolders combined) | 2 | 5,592 |
 | **Total** | | **10,774** |
 
-Sources: Kaggle, GitHub and Mendeley Data. **TODO: add exact dataset names and links.** Respect each dataset's licence; the images are not included in this repo.
+Sources: public datasets from Kaggle, GitHub and Mendeley Data. The images and the prepared training arrays are not included in this repo; use any plant-health image dataset sorted into the three classes, and respect its licence.
 
 Put the images in `dataset/healthy`, `dataset/wilted` and `dataset/yellowing` (subfolders are fine), next to the training scripts.
 
