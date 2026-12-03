@@ -1,4 +1,4 @@
-# AI Gardener 🌱🤖
+# AI Gardener 
 
 A small, low-cost robot that **finds a plant, drives to it, takes a photo and checks its health** with a convolutional neural network (CNN) written **from scratch in NumPy**, running on a Raspberry Pi.
 
