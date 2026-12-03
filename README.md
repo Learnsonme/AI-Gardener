@@ -9,8 +9,9 @@ It was my first robotics project, built at home on an upcycled RC car, and enter
 <p align="center"><a href="https://youtu.be/nFIvU3PDWVg"><img src="https://img.youtube.com/vi/nFIvU3PDWVg/hqdefault.jpg" width="60%" alt="AI Gardener demo video"></a></p>
 
 <p align="center">
-  <img src="docs/images/rover_front.jpg" width="45%">
+  <img src="docs/images/live_view.jpg" width="45%">
   <img src="docs/images/result_wilted.jpg" width="45%">
+  <br><i>What the rover sees while approaching (left) and the result after it takes the photo (right).</i>
 </p>
 
 ## What it does
@@ -22,7 +23,7 @@ It was my first robotics project, built at home on an upcycled RC car, and enter
 
 A person always checks the result before watering or fertilising: the robot points out problems, the human decides.
 
-<p align="center"><img src="docs/images/live_view.jpg" width="70%"><br><i>Live view from the rover: state, plant outline, steering decision and "plant fills %" bar.</i></p>
+<p align="center"><img src="docs/images/rover_in_garden.jpg" width="70%"><br><i>The AI Gardener on the garden path: upcycled RC car, Raspberry Pi and webcam.</i></p>
 
 ## How it works (short version)
 
